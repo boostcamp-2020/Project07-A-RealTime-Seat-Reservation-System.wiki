@@ -16,6 +16,9 @@
 <br/>
 <br/>
 
+## 요구 사항 분석
+[기획안](https://docs.google.com/presentation/d/120TvbgSlITaDwbU04hDursEljZI0IQQwrFRnRTR8ECc/edit#slide=id.ga21c774cc1_2_78)
+
 ## 👨‍👨‍👧‍👦 데일리 스크럼
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:------:| ------ | ------ |:------:| ------ |
