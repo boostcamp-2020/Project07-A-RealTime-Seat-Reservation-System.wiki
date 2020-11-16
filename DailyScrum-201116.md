@@ -1,0 +1,12 @@
+### 이번 주 목표
+- 개발환경 세팅(목요일)
+- CI/CD 적용(목요일)
+- feature 리스트 작성(GitHub 이슈 활용)
+- 컴포넌트 디자인(화요일)+Material UI 고려
+- API 설계, API 문서 작성(수요일)
+- DB 설계(수요일)
+- 학습
+- Typescript, mongoDB, GraphQL - 공동
+- redis, socket - BE 석현, 수민
+- webgl, canvas - FE 지연, 국신
+- 개발 목표 - 로그인, 좌석 구현(국신, 지연), socket + redis 활용(석현, 수민)
