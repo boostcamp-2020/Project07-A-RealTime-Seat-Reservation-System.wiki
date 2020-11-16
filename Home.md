@@ -10,7 +10,7 @@
 
 [그라운드 룰](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-[개발 컨벤션]()
+[개발 컨벤션](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 [브랜치 관리 규칙]()
 <br/>
