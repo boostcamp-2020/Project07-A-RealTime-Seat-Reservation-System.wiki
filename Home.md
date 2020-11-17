@@ -18,6 +18,7 @@
 
 ## 요구 사항 분석
 [기획안](https://docs.google.com/presentation/d/120TvbgSlITaDwbU04hDursEljZI0IQQwrFRnRTR8ECc/edit#slide=id.ga21c774cc1_2_78)
+[컴포넌트 분석](https://docs.google.com/presentation/d/1hYP0alIfHYfZ6QjzQN9Cvbwl-2p1TcGCOOw2NJV95rE/edit#slide=id.gac13b6d337_0_105)
 
 ## 👨‍👨‍👧‍👦 데일리 스크럼
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
