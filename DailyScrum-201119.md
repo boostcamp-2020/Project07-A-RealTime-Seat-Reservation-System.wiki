@@ -5,7 +5,7 @@
 
 이국신: canvas를 이용한 좌석 구현, 클릭 이벤트 처리 방법 설계
 
-이석현: graphql, socker 서버 구조 짰음
+이석현: graphql, socket 서버 구조 짰음
 
 ### 공유 할 내용
 
