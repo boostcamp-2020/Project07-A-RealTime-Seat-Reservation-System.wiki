@@ -30,7 +30,7 @@
 
 ## 회고
 
-- [1주차 회고]()
+- [1주차 회고](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%5D)
 
 ## 👨‍👨‍👧‍👦 데일리 스크럼
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
