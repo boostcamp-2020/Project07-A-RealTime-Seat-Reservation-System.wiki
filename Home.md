@@ -8,20 +8,22 @@
 
 ## 🏘️ 팀 그라운드 룰
 
-[그라운드 룰](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [그라운드 룰](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
-[개발 컨벤션](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [개발 컨벤션](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-[브랜치 관리 규칙](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B4%80%EB%A6%AC)
+- [브랜치 관리 규칙](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EA%B4%80%EB%A6%AC)
+
 <br/>
 <br/>
 
 ## 🗂 요구 사항 분석
-[기획안](https://docs.google.com/presentation/d/120TvbgSlITaDwbU04hDursEljZI0IQQwrFRnRTR8ECc/edit#slide=id.ga21c774cc1_2_78)
+- [기획안](https://docs.google.com/presentation/d/120TvbgSlITaDwbU04hDursEljZI0IQQwrFRnRTR8ECc/edit#slide=id.ga21c774cc1_2_78)
 
-[컴포넌트 분석](https://docs.google.com/presentation/d/1hYP0alIfHYfZ6QjzQN9Cvbwl-2p1TcGCOOw2NJV95rE/edit#slide=id.gac13b6d337_0_105)
+- [컴포넌트 분석](https://docs.google.com/presentation/d/1hYP0alIfHYfZ6QjzQN9Cvbwl-2p1TcGCOOw2NJV95rE/edit#slide=id.gac13b6d337_0_105)
 
-[BackLog](https://docs.google.com/spreadsheets/d/1RSmyQCIZKlGQlje7D7zUx5tcg8ERfyr9fi9ObdiuUwE/edit?usp=sharing)
+- [BackLog](https://docs.google.com/spreadsheets/d/1RSmyQCIZKlGQlje7D7zUx5tcg8ERfyr9fi9ObdiuUwE/edit?usp=sharing)
+
 <br/>
 <br/>
 ## 👨‍👨‍👧‍👦 데일리 스크럼
