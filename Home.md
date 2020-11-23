@@ -36,7 +36,7 @@
 
 - [1주차 회고](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%5D)
 
-## 👨‍👨‍👧‍👦 데일리 스크럼
+## 👨‍👨‍👧‍👦 데일리 스크럼 및 스프린트 계획(매주 월요일)
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:------:| ------ | ------ |:------:| ------ |
 | 1주차 | [11/16](/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/DailyScrum-201116) | [11/17](/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/DailyScrum-201117) | [11/18](/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/DailyScrum-201118) | [11/19](/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/DailyScrum-201119) | [11/20](/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/DailyScrum-201120) |
