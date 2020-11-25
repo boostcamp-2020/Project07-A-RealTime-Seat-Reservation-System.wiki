@@ -30,6 +30,7 @@
 ## 개발 Log
 - [웹소켓에 대하여](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EC%9B%B9-%EC%86%8C%EC%BC%93%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
 - [Redis에 대하여](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Redis%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
+- [Client Socket Event](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Client-Socket-Event)
 
 
 ## 회고
