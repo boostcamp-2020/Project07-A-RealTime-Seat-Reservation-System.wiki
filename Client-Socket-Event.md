@@ -12,7 +12,7 @@ const socket = io(`http://localhost:8080/A`, {
 socket.emit("joinRoom", 회차별ID)
 ~~~
 
-## 좌석 선택 이벤트
+## 좌석 선택, 취소 이벤트
 ~~~
 socket.emit("clickSeat", 회차별ID, 좌석ID, 좌석DATA)
 ~~~
