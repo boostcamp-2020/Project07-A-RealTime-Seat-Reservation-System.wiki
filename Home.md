@@ -31,6 +31,12 @@
 
 - [1주차 회고](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%5D)
 
+## 개발 Log
+- [웹소켓에 대하여](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EC%9B%B9-%EC%86%8C%EC%BC%93%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
+- [Redis에 대하여](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Redis%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
+- [Client Socket Event](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Client-Socket-Event)
+
+
 ## 👨‍👨‍👧‍👦 데일리 스크럼 및 스프린트 계획(매주 월요일)
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:------:| ------ | ------ |:------:| ------ |
