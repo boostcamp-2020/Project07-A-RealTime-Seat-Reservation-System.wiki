@@ -18,6 +18,8 @@
 
 - receiveSeat, receiveCount
 
+- 공연 목록페이지가 생기게 되면 socket 연결 시점을 다시 고려해 봐야할듯
+
 ### 오늘 할 일
 신지연: 잔여석 store 만들기. 관련된 것 연결.
 
