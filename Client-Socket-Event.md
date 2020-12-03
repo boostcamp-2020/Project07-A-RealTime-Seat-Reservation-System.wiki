@@ -1,7 +1,7 @@
 # Client socket event
 ## 웹 소켓 접속
 ~~~
-const socket = io(`http://localhost:8080/A`, {
+const socket = io(`url`, {
     transports: ["websocket"],
     upgrade: false,
   });
