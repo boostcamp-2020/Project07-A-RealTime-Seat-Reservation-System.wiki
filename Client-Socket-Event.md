@@ -1,7 +1,7 @@
 # Client socket event
 ## 웹 소켓 접속
 ~~~
-const socket = io(`url`, {
+const socket = io("SERVER_URI/client", {
     transports: ["websocket"],
     upgrade: false,
   });
@@ -71,15 +71,3 @@ socket.emit("willCancelBooking", scheduleId, [좌석DATA])
 ~~~
 socket.emit("notCancelBooking", scheduleId, [좌석DATA])
 ~~~
-
-## 예매 취소
-~~~
-socket.emit("cancelBooking", scheduleId, [좌석DATA])
-~~~
-
-## 예매하기
-~~~
-socket.emit("bookSeat", scheduleId, [좌석DATA])
-~~~
-
-
