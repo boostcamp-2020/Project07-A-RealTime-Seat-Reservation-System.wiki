@@ -2,27 +2,36 @@
 
 ## QUERY
 ~~~
-items: [Item]
+items(genre: String): [Item]
 itemDetail(itemId: ID): Item
-scheduleListByMonth(itemId: ID, startDate: ISODate, endDate: ISODate): [Schedule]
+scheduleListByMonth(itemId: ID, startDate: String, endDate: String): [Schedule]
 bookingListByUserId(userId: ID): [Booking]
+genres: [Genre]
 ~~~
 
 ## MUTATION
 ~~~
-createUser(userName: String): [UserResult]
+createUser(userName: String): UserResult
 bookItem(userId: ID, item: ItemInput, schedule: ScheduleInput, seats: [SeatInput]): [Booking]
-cancelItem(userId: ID, bookingIdL ID): [Booking]
+cancelItem(userId: ID, bookingId: ID): [Booking]
 ~~~
 
 ## Schema
 ~~~
-directive @specifiedBy(url: String!) on SCALAR
 type Booking {
   _id: ID
   item: Item
   schedule: Schedule
-  seats: [Seat]
+  seats: [BookingSeat]
+}
+
+type BookingSeat {
+  _id: ID
+  name: String
+  class: String
+  status: String
+  color: String
+  price: Int
 }
 
 type Class {
@@ -34,6 +43,10 @@ scalar Date
 
 scalar DateTime
 
+type Genre {
+  name: String
+}
+
 type Item {
   _id: ID
   name: String
@@ -44,6 +57,10 @@ type Item {
   minBookingCount: Int
   maxBookingCount: Int
   prices: [Price]
+  classes: [Class]
+  genre: String
+  runningTime: String
+  ageLimit: String
 }
 
 input ItemInput {
@@ -79,7 +96,7 @@ type Price {
 }
 
 type Query {
-  items: [Item]
+  items(genre: String): [Item]
   itemDetail(itemId: ID): Item
   scheduleListByMonth(
     itemId: ID
@@ -87,6 +104,7 @@ type Query {
     endDate: String
   ): [Schedule]
   bookingListByUserId(userId: ID): [Booking]
+  genres: [Genre]
 }
 
 type Schedule {
@@ -112,6 +130,9 @@ input SeatInput {
   _id: ID
   name: String
   class: String
+  status: String
+  color: String
+  price: Int
 }
 
 type User {
@@ -123,7 +144,5 @@ type UserResult {
   result: Boolean
   user: User
 }
-
-
 ~~~
 
