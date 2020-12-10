@@ -21,7 +21,7 @@ cancelItem(userId: ID, bookingId: ID): [Booking]
 type Booking {
   _id: ID
   item: Item
-  schedule: Schedule
+  schedule: BookedSchedule
   seats: [BookingSeat]
 }
 
@@ -111,6 +111,11 @@ type Schedule {
   _id: ID
   date: DateTime
   seatGroups: [Class]
+}
+
+type BookedSchedule {
+  _id: ID
+  date: String
 }
 
 input ScheduleInput {
