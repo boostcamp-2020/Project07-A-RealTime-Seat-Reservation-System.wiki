@@ -115,7 +115,7 @@ type Schedule {
 
 input ScheduleInput {
   _id: ID
-  date: DateTime
+  date: String
 }
 
 type Seat {
@@ -130,9 +130,6 @@ input SeatInput {
   _id: ID
   name: String
   class: String
-  status: String
-  color: String
-  price: Int
 }
 
 type User {
