@@ -1,5 +1,3 @@
-실시간 data를 레디스로 관리하니 redis 의 기능을 이용해 여러 기능들을 만들 수 있었다.
-
 # REDIS WATCH 를 이용한 동시 클릭 방지
 ## REDIS TRANSACTION
 
@@ -25,7 +23,7 @@ Redis 는 재시작할 때에 이러한 비정상적인 상황들을 감지하�
 
 redis-check-aof tool 을 사용하면 server 가 다시 시작될 수 있도록 부분적으로 기록된 작업들을 지움으로써 error 상황을 해결할 수 있다.
 
-### REDIS WATCH
+## REDIS WATCH
 
 WATCH 된 키는 변경 사항을 감지하기 위해 모니터 된다. 
 
