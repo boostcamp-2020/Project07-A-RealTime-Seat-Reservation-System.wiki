@@ -84,7 +84,7 @@ redis.psubscribe("__key*__:*");
 
 이 key를 분해하여, 좌석을 선택한 사용자에게 소켓 이벤트를 날려 줄 수 있다.
 
-추가 정보 ![redis의 key 만료 처리 방법](http://pigbrain.github.io/opensource/2015/02/18/RedisMemoyPolicyAboutExpireData_on_Redis)
+추가 정보 [redis의 key 만료 처리 방법](http://pigbrain.github.io/opensource/2015/02/18/RedisMemoyPolicyAboutExpireData_on_Redis)
 
 
 
