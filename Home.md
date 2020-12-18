@@ -39,6 +39,7 @@
 - [Client Socket Event](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Client-Socket-Event)
 - [GraphQL API](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/GraphQL-API)
 - [웹 워커 도입기](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/REDIS-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-DATA-%EA%B4%80%EB%A6%AC)
+- [REDIS 기능들을 이용한 기능 구현](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/REDIS-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-DATA-%EA%B4%80%EB%A6%AC)
 
 
 ## 👨‍👨‍👧‍👦 데일리 스크럼 및 스프린트 계획(매주 월요일)
