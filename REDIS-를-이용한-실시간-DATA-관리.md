@@ -45,4 +45,45 @@ redis transaction 에 좋은 글을 보고 싶으면,
 참고하자!
 
 # REDIS PUB / SUB 을 이용한 좌석 취소
-... 나중에 업로드 예정
+
+## REDIS PUB / SUB
+Redis Server 에 연결된 Redis Client 들이 Channel 을 통해 메세지를 주고 받을 수 있는 기능
+
+Ex) Client A 가 Channel AB 에 message Publish -> Client B 는 Channel AB 를 Subscribe 통해 message 받을 수 있음 
+
+## REDIS EXPIRE
+
+Redis 에서는 key 에 만료 시간을 설정할 수 있다.
+
+또한, Redis 에서는 key event에 대해 message 를 날리는 config 가 있고,
+
+이 message 는 채널을 구독해 수신 받을 수 있다
+
+만료 채널은 __keyevent@<db>__:expired 이다.
+
+## 좌석 취소
+
+위에 언급한 2가지의 레디스 기능을 통해 만료를 걸고 이벤트를 수신해보자
+~~~
+redis.config("SET", "notify-keyspace-events", "Ex");
+~~~
+위의 코드처럼 redis가 key 만료에 관한 메세지를 날리게 설정한다.
+
+그리고 redis를 채널의 패턴을 통해 채널을 구독할 수 있다.
+~~~
+redis.psubscribe("__key*__:*");
+~~~
+~~~
+ redis.on("pmessage", (pattern: any, channel: any, message: string) => {
+   console.log(pattern, channel, message)
+   // __key*__:, *__keyevent@<db>__:expired, keyName
+  });
+~~~
+
+위와 같이 패턴을 구독한 채널에게 메세지를 받을 수 있으며, message 로 만료된 key를 받을 수 있다!
+
+이 key를 분해하여, 좌석을 선택한 사용자에게 소켓 이벤트를 날려 줄 수 있다.
+
+
+
+
