@@ -116,7 +116,7 @@ export default function useConcertInfo() {
 }
 ```
 
-# 개선해야할 점
+## 개선해야할 점
 - typescript의 장점을 활용하기 위해 interface 정의를 더 구체적으로 하기    
 ex)
 ```typescript
