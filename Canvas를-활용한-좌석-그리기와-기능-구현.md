@@ -65,5 +65,36 @@
 ## 드래그 기능
 
 ``` javascript
+const dragging = (e: any) => {
+    e.stopPropagation();
+    const canvas = canvasRef.current;
+    isDragged = true;
+    let lastX = e.offsetX;
+    let lastY = e.offsetY;
 
+    if (xDiff || yDiff) {
+      //최초로 마우스가 눌린 곳과 마우스가 가장 마지막에 위치한 좌표를 배율을 고려햐여 빼준다.
+      movedXOffset = (xDiff -lastX) / scale;
+      movedYOffset = (yDiff - lastY) / scale;
+
+      //좌석 배치도 왼쪽으로 벗어나지 못하게 한다.
+      if (movedXOffset + drawOffset.x < 0) {
+        movedXOffset = -drawOffset.x;
+      }
+      
+      //좌석 배치도 위로 벗어나지 못하게 한다.
+      if (movedYOffset + drawOffset.y < 0) {
+        movedYOffset = -drawOffset.y;
+      }
+      // 좌석 배치도 오른쪽으로 벗어나지 못하게 한다.
+      if (movedXOffset + drawOffset.x > canvas.width - canvas.width / scale) {
+        movedXOffset = canvas.width - canvas.width / scale - drawOffset.x;
+      }
+      // 좌석 배치도 아래로 벗어나지 못하게 한다.
+      if (movedYOffset + drawOffset.y > canvas.height - canvas.height / scale) {
+        movedYOffset = canvas.height - canvas.height / scale - drawOffset.y;
+      }
+      drawSeats();
+    }
+  };
 ```
