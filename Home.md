@@ -43,7 +43,7 @@
 - [REDIS 기능들을 이용한 기능 구현](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/REDIS-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-DATA-%EA%B4%80%EB%A6%AC)
 - [Canvas를 활용한 좌석 그리기와 기능 구현](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Canvas%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A2%8C%EC%84%9D-%EA%B7%B8%EB%A6%AC%EA%B8%B0%EC%99%80-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
-<br />
+<br/>
 ## 👨‍👨‍👧‍👦 데일리 스크럼 및 스프린트 계획(매주 월요일)
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:------:| ------ | ------ |:------:| ------ |
