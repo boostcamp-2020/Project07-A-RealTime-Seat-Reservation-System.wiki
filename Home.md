@@ -41,6 +41,7 @@
 - [웹 워커 도입기](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/%EC%9B%B9-%EC%9B%8C%EC%BB%A4%EC%97%90-%EB%8F%84%EC%A0%84-%ED%95%9C-%EC%9D%B4%EC%9C%A0)
 - [REDIS 기능들을 이용한 기능 구현](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/REDIS-%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8B%9C%EA%B0%84-DATA-%EA%B4%80%EB%A6%AC)
 - [Canvas를 활용한 좌석 그리기와 기능 구현](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Canvas%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A2%8C%EC%84%9D-%EA%B7%B8%EB%A6%AC%EA%B8%B0%EC%99%80-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
+- [Redux와 Typescript를 이용한 상태관리](https://github.com/boostcamp-2020/Project07-A-RealTime-Seat-Reservation-System/wiki/Redux%EC%99%80-Typescript%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC)
 
 <br />
 
